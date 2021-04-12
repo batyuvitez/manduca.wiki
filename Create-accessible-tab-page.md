@@ -12,3 +12,4 @@ Accessible tab pages markdown is very simple?
              tab #2 content
          </div>
 ```
+Note: This script needs jQuery migrate.
